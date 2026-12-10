@@ -17,13 +17,14 @@ When the device is turned on, holes move from emitter to base resulting in a cur
 5. <img width="1280" height="678" alt="WhatsApp Image 2026-12-07 at 9 41 49 AM (2)" src="https://github.com/user-attachments/assets/fca74402-8515-4d43-8d9f-f0ca3bad3dd9" />
 
 
- 
+ <img width="1280" height="671" alt="WhatsApp Image 2026-12-07 at 9 41 49 AM (3)" src="https://github.com/user-attachments/assets/5576548a-f744-4087-a3af-045dc369d76f" />
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
  
+
 Reference model graph from the supplied record.
 7. PROCEDURE
 1. Set up the circuit as shown in the circuit diagram.
