@@ -16,6 +16,7 @@ When the device is turned on, holes move from emitter to base resulting in a cur
 4. CIRCUIT DIAGRAM
 5. <img width="1280" height="678" alt="WhatsApp Image 2026-12-07 at 9 41 49 AM (2)" src="https://github.com/user-attachments/assets/fca74402-8515-4d43-8d9f-f0ca3bad3dd9" />
 
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
